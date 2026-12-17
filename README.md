@@ -43,7 +43,7 @@ The **4-Channel High-Voltage Cable Metal Sheath Circulating Current Online Monit
 | :--- | :--- |
 | [Product Technical White Paper](docs/Product_Technical_White_Paper.md) | Architecture, signal processing algorithms, hardware specs, RS485/Ethernet wiring, and Modbus register map |
 | [Host Tool V1 User & Configuration Manual](docs/Host_Tool_V1_User_Manual.md) | Step-by-step guide for connecting, monitoring waveforms, configuring CT ratios, and field calibration |
-| [Product Brochure (HTML)](docs/Product_Brochure.html) | Printable 2-page A4 product brochure (compatible with GitHub Pages) |
+| [Product Brochure (Online View)](https://shinar-of-clark.github.io/SSCM-4CH-Sheath-Current-Monitor/docs/Product_Brochure.html) | Printable 2-page A4 product brochure (hosted via GitHub Pages) |
 
 ---
 
