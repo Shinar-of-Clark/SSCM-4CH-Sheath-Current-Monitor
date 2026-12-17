@@ -43,7 +43,7 @@ The **4-Channel High-Voltage Cable Metal Sheath Circulating Current Online Monit
 | :--- | :--- |
 | [Product Technical White Paper](docs/Product_Technical_White_Paper.md) | Architecture, signal processing algorithms, hardware specs, RS485/Ethernet wiring, and Modbus register map |
 | [Host Tool V1 User & Configuration Manual](docs/Host_Tool_V1_User_Manual.md) | Step-by-step guide for connecting, monitoring waveforms, configuring CT ratios, and field calibration |
-| [Product Brochure (PDF)](docs/Product_Brochure.pdf) | Printable 2-page A4 product brochure (viewable directly on GitHub) |
+| [Product Brochure](docs/Product_Brochure.md) | Visual 2-page A4 product brochure (with PDF download) |
 
 ---
 
