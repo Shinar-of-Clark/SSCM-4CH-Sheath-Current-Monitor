@@ -413,13 +413,13 @@
         break-inside: avoid !important;
       }
 
-      /* 第一页后强制分页，进入第二页背面 */
+      /* Force page break after Page 1 */
       .page:first-of-type {
         page-break-after: always !important;
         break-after: page !important;
       }
 
-      /* 最后一页绝不分页，严禁产生多余空白页 */
+      /* Prevent extra blank page after last page */
       .page:last-of-type {
         page-break-after: avoid !important;
         break-after: avoid !important;

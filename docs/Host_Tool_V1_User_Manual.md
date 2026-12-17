@@ -1,6 +1,6 @@
 # 4-Channel High-Voltage Cable Sheath Circulating Current Host Tool V1 — User & Configuration Manual
 
-> **Applicable Software**: `4通道高压电缆护套环流在线监测调试上位机V1.exe`  
+> **Applicable Software**: `SSCM-4CH_Host_Tool_V1.exe`  
 > **Companion Hardware**: 4-Channel HV Cable Metal Sheath Circulating Current Online Monitoring Unit (`SSCM-4CH`)  
 > **Communication Interfaces**: Industrial Ethernet (`Modbus-TCP`) / Isolated RS485 (`Modbus-RTU`)
 >
